@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roma's Kitchen — Authentic Italian Cuisine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-name">Roma's Kitchen</span>
+        <span class="logo-tagline">Ristorante Italiano</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservations">Reservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#reservations" class="btn-reserve">Book a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub fade-in">Welcome to</p>
+      <h1 class="hero-title fade-in delay-1">Roma's Kitchen</h1>
+      <p class="hero-desc fade-in delay-2">Authentic Italian cuisine crafted with passion,<br />tradition, and the finest ingredients.</p>
+      <div class="hero-btns fade-in delay-3">
+        <a href="#menu" class="btn btn-gold">Explore Menu</a>
+        <a href="#reservations" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE STRIP ── -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Authentic Flavors</span><span class="sep">✦</span>
+      <span>Fresh Ingredients</span><span class="sep">✦</span>
+      <span>Crafted with Love</span><span class="sep">✦</span>
+      <span>Family Recipes</span><span class="sep">✦</span>
+      <span>Italian Tradition</span><span class="sep">✦</span>
+      <span>Authentic Flavors</span><span class="sep">✦</span>
+      <span>Fresh Ingredients</span><span class="sep">✦</span>
+      <span>Crafted with Love</span><span class="sep">✦</span>
+      <span>Family Recipes</span><span class="sep">✦</span>
+      <span>Italian Tradition</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-image-wrap reveal">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Chef at Roma's Kitchen" />
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">25</span>
+          <span class="badge-text">Years of<br/>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">A Taste of Italy, <em>Right Here</em></h2>
+        <p class="about-text">Founded in 1999 by the Rossi family, Roma's Kitchen was born from a deep love for the flavors, aromas, and traditions of Southern Italy. Every dish we serve carries the memory of our grandmother's kitchen in Naples.</p>
+        <p class="about-text">We source only the finest local and imported ingredients — hand-rolled pasta, slow-simmered sauces, and perfectly aged wines — to bring you an experience that goes beyond a meal.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">50+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">200+</span>
+            <span class="stat-label">Wine Labels</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4.9★</span>
+            <span class="stat-label">Guest Rating</span>
+          </div>
+        </div>
+        <a href="#reservations" class="btn btn-gold">Reserve Your Experience</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES STRIP ── -->
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature reveal">
+        <div class="feature-icon">🌿</div>
+        <h3>Farm Fresh</h3>
+        <p>Daily deliveries of seasonal ingredients from local farms.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">👨‍🍳</div>
+        <h3>Master Chefs</h3>
+        <p>Our team trained in Milan, Naples, and Florence.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">🍷</div>
+        <h3>Curated Wines</h3>
+        <p>Handpicked selection of Italian and international wines.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-icon">🕯️</div>
+        <h3>Private Dining</h3>
+        <p>Exclusive rooms available for special occasions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MENU ── -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <p class="section-label text-center reveal">What We Serve</p>
+      <h2 class="section-title text-center reveal">Our Menu</h2>
+      <p class="section-desc text-center reveal">Each dish is prepared to order using time-honoured techniques.</p>
+
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-cat="starters">Starters</button>
+        <button class="tab-btn" data-cat="mains">Mains</button>
+        <button class="tab-btn" data-cat="desserts">Desserts</button>
+        <button class="tab-btn" data-cat="drinks">Drinks</button>
+      </div>
+
+      <div id="menu-grid" class="menu-grid"></div>
+      <p id="menu-loading" class="loading-text">Loading menu…</p>
+    </div>
+  </section>
+
+  <!-- ── FULL-WIDTH QUOTE ── -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote class="restaurant-quote reveal">
+        "Food is our common ground, a universal experience."
+        <cite>— James Beard</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <p class="section-label text-center reveal">A Glimpse Inside</p>
+      <h2 class="section-title text-center reveal">Gallery</h2>
+    </div>
+    <div id="gallery-grid" class="gallery-grid"></div>
+    <p id="gallery-loading" class="loading-text">Loading gallery…</p>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightbox-close">✕</button>
+      <img src="" alt="" id="lightbox-img" />
+    </div>
+  </section>
+
+  <!-- ── RESERVATIONS ── -->
+  <section id="reservations" class="section reservation-section">
+    <div class="container reservation-wrap">
+      <div class="reservation-info reveal">
+        <p class="section-label">Book a Table</p>
+        <h2 class="section-title">Make a <em>Reservation</em></h2>
+        <p>We welcome you to join us for an unforgettable dining experience. Tables can be booked online or by phone.</p>
+        <ul class="info-list">
+          <li><span>📍</span> 128 Via Roma, Little Italy, NY 10013</li>
+          <li><span>📞</span> +1 (212) 555-0192</li>
+          <li><span>🕐</span> Mon – Thu: 5 PM – 10 PM</li>
+          <li><span>🕐</span> Fri – Sat: 4 PM – 11 PM</li>
+          <li><span>🕐</span> Sunday: 4 PM – 9 PM</li>
+        </ul>
+      </div>
+      <form class="reservation-form reveal" id="reservation-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" name="phone" placeholder="+1 (555) 000-0000" required />
+          </div>
+          <div class="form-group">
+            <label>Guests</label>
+            <select name="guests" required>
+              <option value="">Select guests</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option>
+              <option>7</option><option>8+</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label>Time</label>
+            <select name="time" required>
+              <option value="">Select time</option>
+              <option>5:00 PM</option><option>5:30 PM</option>
+              <option>6:00 PM</option><option>6:30 PM</option>
+              <option>7:00 PM</option><option>7:30 PM</option>
+              <option>8:00 PM</option><option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Special Requests</label>
+          <textarea name="special_requests" rows="3" placeholder="Dietary requirements, celebrations, accessibility needs…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">Confirm Reservation</button>
+        <p class="form-msg" id="reservation-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-wrap">
+      <div class="contact-form-wrap reveal">
+        <p class="section-label">Get in Touch</p>
+        <h2 class="section-title">Contact <em>Us</em></h2>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" name="subject" placeholder="How can we help?" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" rows="5" placeholder="Tell us more…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold">Send Message</button>
+          <p class="form-msg" id="contact-msg"></p>
+        </form>
+      </div>
+      <div class="contact-map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.2!2d-74.0!3d40.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQzJzEyLjAiTiA3NMKwMDAnMDAuMCJX!5e0!3m2!1sen!2sus!4v1620000000000"
+          width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        <div class="map-card">
+          <h4>Roma's Kitchen</h4>
+          <p>128 Via Roma, Little Italy<br/>New York, NY 10013</p>
+          <p>📞 +1 (212) 555-0192</p>
+          <p>✉️ hello@romaskitchen.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-name">Roma's Kitchen</span>
+        <p>Bringing the flavours of Italy to your table since 1999.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">tw</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Opening Hours</h4>
+        <ul>
+          <li>Mon – Thu: 5 PM – 10 PM</li>
+          <li>Fri – Sat: 4 PM – 11 PM</li>
+          <li>Sunday: 4 PM – 9 PM</li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>128 Via Roma, Little Italy<br/>New York, NY 10013</p>
+        <p>+1 (212) 555-0192</p>
+        <p>hello@romaskitchen.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Roma's Kitchen. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
